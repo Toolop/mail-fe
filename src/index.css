@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400;1,500;1,600&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Sora:wght@100;200;300;400;500&family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  padding: 0px !important;
+  margin: 0px !important;
+  background-color: #FDF4EE;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  .font-display-2xl {
+    @apply font-montserrat;
+    @apply font-medium;
+    font-size: 227px;
+    line-height: 90%;
+    letter-spacing: -2%;
+    margin-bottom: 0;
+  }
+  .font-display-xl {
+    @apply font-montserrat;
+    @apply font-medium;
+    font-size: 140px;
+    line-height: 110%;
+    letter-spacing: -2%;
+    margin-bottom: 0;
+  }
+  .font-display-m {
+    @apply font-montserrat;
+    @apply font-medium;
+    font-size: 84px;
+    line-height: 130%;
+    letter-spacing: -1%;
+    margin-bottom: 0;
+  }
+
+  h1 {
+    @apply font-medium font-pixel;
+    font-size: 64px;
+    line-height: 110%;
+    letter-spacing: -1%;
+    margin-bottom: 0;
+  }
+  
+  h2 {
+    @apply font-medium font-pixel;
+    font-size: 48px;
+    line-height: 120%;
+    letter-spacing: -1%;
+    margin-bottom: 0;
+  }
+  
+  h3 {
+    @apply font-medium font-pixel;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: -1%;
+    margin-bottom: 0;
+  }
+  
+  h4 {
+    @apply font-medium font-pixel;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: -1%;
+    margin-bottom: 0;
+  }
+  
+  h5 {
+    @apply font-medium font-pixel;
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: -1%;
+    margin-bottom: 0;
+  }
+  
+  h6 {
+    @apply font-regular font-pixel;
+    font-size: 18px;
+    line-height: 130%;
+    letter-spacing: -1%;
+    margin-bottom: 0;
+  }
+  
+  p {
+    @apply font-regular font-pixel;
+    font-size: 15px;
+    line-height: auto;
+    letter-spacing: -2%;
+    margin-bottom: 0;
+  }
+  
+  .font-button {
+    @apply font-pixel;
+    font-weight: bold;
+    font-size: 20px;
+    line-height: auto;
+    letter-spacing: -1%;
+    margin-bottom: 0;
+  }
+  
+  .font-caption {
+    @apply font-medium font-pixel;
+    font-size: 15px;
+    line-height: auto;
+    letter-spacing: -2%;
+    margin-bottom: 0;
+  }
+  
+  .font-body-large-medium {
+    @apply font-medium font-pixel;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    margin-bottom: 0;
+  }
+  
+  .font-body-large-regular {
+    @apply font-regular font-pixel;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: -1%;
+    margin-bottom: 16px;
+  }  
+
+  .background-image {
+    z-index: -1; /* Menempatkan gambar di belakang elemen lain */
+  }
+  .text-header{
+    @apply font-pixel;
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: -1%;
+    margin-bottom: 16px;
+  }
+}
